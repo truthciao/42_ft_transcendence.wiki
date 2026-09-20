@@ -1,4 +1,3 @@
-<html><head></head><body>
 Status Code | Name | Meaning | Common Example
 -- | -- | -- | --
 200 | OK | The request was successful. | GET /profiles/me returns the profile
@@ -14,5 +13,3 @@ Status Code | Name | Meaning | Common Example
 500 | Internal Server Error | An unexpected error occurred on the server. | Unhandled NestJS/Prisma error
 502 | Bad Gateway | A gateway/proxy received an invalid response from an upstream server. | Nginx cannot get a valid response from API
 503 | Service Unavailable | The server is temporarily unable to handle the request. | API or database is unavailable
-
-</body></html>
