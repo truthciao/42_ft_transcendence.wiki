@@ -1,1 +1,2 @@
-pnpm --filter api exec prisma db seed
+docker compose exec api sh
+pnpm --filter api db:seed:virtual-users
