@@ -1,7 +1,6 @@
 Bootstrap admin:
 
-docker compose run --rm --no-deps migrate \
-  sh -c 'pnpm --dir apps/api exec prisma db seed'
+docker compose --profile seed run --rm seed
 
 10,000 virtual users:
 
